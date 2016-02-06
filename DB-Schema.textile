@@ -1,6 +1,28 @@
 Database schema
 
 
+
++users
+-----
+id int
+email_id String
+address String
+address2 String
+locality String
+city String
+pincode long
+donor bool
+recipient bool
+admin_approved bool
+join_date Date
+request_count
+fulfilled_count
+donation_count
+health_information String  //path to some kind of medical record file (EMR)
+blood_group String 
+password String //encrypted. Even admins cannot access directly
+account_status String //active inactive blocked
+
 admin_users
 -----
 id int
@@ -31,25 +53,4 @@ Last_known_location String // lat long
 Comments_from_admin String
 other_request_ids String //csv for other request_ids in the event that one request needs more than one person to donate. App flow needs to be thought through. 
 
-
-
-users
------
-id int
-email_id String
-address String
-address2 String
-locality String
-city String
-pincode long
-donor bool
-recipient bool
-admin_approved bool
-join_date Date
-request_count
-fulfilled_count
-donation_count
-health_information String  //path to some kind of medical record file (EMR)
-blood_group String 
-password String //encrypted. Even admins cannot access directly
-account_status String //active inactive blocked
+ 
