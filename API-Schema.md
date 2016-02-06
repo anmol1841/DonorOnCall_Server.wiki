@@ -12,8 +12,8 @@ password<br/>
 
 ### response
 {
-"200"
-"Successfully logged in"
+"code": "200"
+"value":"Successfully logged in"
 }
 
 
@@ -34,15 +34,15 @@ donor_or_recipient //required - donor, recipient or both
 
 ###Output:
 { <br/> 
-"200"<br/> 
-"Registration was successful" <br/>
+"code":"200"<br/> 
+"value":"Registration was successful" <br/>
 } <br/>
 <br/>
 OR<br/>
 <br/>
 { <br/>
-"204" <br/>
-"Registration failed because the following fields missing: A,B, C" <br/>
+"code":"204" <br/>
+"value":"Registration failed because the following fields missing: A,B, C" <br/>
 } <br/>
 
 
