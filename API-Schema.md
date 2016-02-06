@@ -1,0 +1,73 @@
+login
+-----
+
+Prefer via OATH OR ANY other secure password exchange mechanism.
+
+
+# **/login**<br/>
+
+### Input:<br/>
+username // email id <br/>
+password<br/>
+
+### response
+{
+"200"
+"Successfully logged in"
+}
+
+
+#  ** /register <br/>
+
+### Input: <br/>
+username <br/>
+password <br/>
+date_of_birth <br/>
+blood_group <br/>
+address //optional <br/>
+address2 //optional <br/>
+locality //optional <br/>
+city optional <br/>
+pincode optional <br/>
+donor_or_recipient //required - donor, recipient or both 
+
+
+###Output:
+{ <br/> 
+"200"<br/> 
+"Registration was successful" <br/>
+} <br/>
+<br/>
+OR<br/>
+<br/>
+{ <br/>
+"204" <br/>
+"Registration failed because the following fields missing: A,B, C" <br/>
+} <br/>
+
+
+/user/requestforblood
+
+### Input: <br/>
+user_id <br/>
+date_time <br/>
+lat <br/>
+long <br/>
+address <br/>
+address2 <br/>
+city <br/>
+pincode <br/>
+patientname <br/>
+purpose <br/>
+urgency (shown as how soon on ui) - show default options <br/>
+<br/>
+<br/>
+### Response <br/>
+<br/>
+{<br/>
+"code":"200"<br/>
+"value": "Response Registered"<br/>
+"tracking_id":"1111"<br/>
+}<br/>
+
+
