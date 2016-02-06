@@ -48,8 +48,8 @@ urgency String //URGENT 3-DAYS 5-DAYS or any particular date / time
 required_date_time DateTime
 donor_id int
 recipient_id int
-tracking_request String //on off
-Last_known_location String // lat long
+tracking_request String //on off - is the user requesting for donor tracking?
+Last_known_location String // lat long - recipient tracking for our purposes
 Comments_from_admin String
 other_request_ids String //csv for other request_ids in the event that one request needs more than one person to donate. App flow needs to be thought through. 
 
