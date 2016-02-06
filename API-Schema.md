@@ -66,8 +66,40 @@ urgency (shown as how soon on ui) - show default options <br/>
 <br/>
 {<br/>
 "code":"200"<br/>
-"value": "Response Registered"<br/>
+"value": "Request Registered"<br/>
 "tracking_id":"1111"<br/>
 }<br/>
 
 
+# /user/checkbloodrequest
+
+### Input: <br/>
+user_id <br/>
+request_id <br/>
+date_time <br/> 
+<br/>
+<br/>
+### Response <br/>
+<br/>
+{<br/>
+"code":"200"<br/>
+"user_id": "101"<br/>
+"tracking_id":"1111"<br/>
+}<br/>
+
+
+# /user/trackdonor
+
+### Input: <br/>
+user_id <br/>
+request_id <br/>
+tracking_id <br/> 
+<br/>
+<br/>
+### Response <br/>
+<br/>
+{<br/>
+"code":"200"<br/>
+"lat": "101"<br/>
+"long":"1111"<br/>
+}<br/>
