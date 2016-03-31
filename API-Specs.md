@@ -279,5 +279,39 @@ Response:
 "message" :"This array contains the list of donor username sorted with distance to the recipient",
 "array" -> JsArray(z)
 }
+  
+**************************************************************************************
 
+### PendingAdminApproval  
 
+This call will for the admin side, it will respond with an array of userIds which are pending for admin's approval.
+
+Response:  
+{         "status" : "Complete",
+            "message" : "This array contains the list of userIds of recipients pending for admins reply "),
+            "array":z}
+
+End Point :  http://app.domain.com/api/pendingAdminsApproval
+  
+
+****************************************************************************
+  
+### PatientDetails
+
+This method will return the details of the patients when asked by the admin before approval of any request. 
+  
+End Point:   http://app.domain.com/api/patientDetails
+  Response: {  
+
+              "status":"ok",
+              "userId":userId,
+              "bloodGroup":bloodGroup,
+              "hospital_name":hospital_name,
+              "name":name,
+              "purpose":purpose,
+              "phoneNo":phoneNo,
+              "request_count":request_count,
+              "how_soon":how_soon,
+              "message":"Recipient Details Loaded"   
+}
+******************************************************
