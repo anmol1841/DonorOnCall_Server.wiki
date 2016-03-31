@@ -5,6 +5,9 @@ Welcome to the DonorOnCall_Server wiki!
 
 To register a new user into the server side database
 
+Endpoint
+
+POST http://app.domain.com/api/register
 
 Request:  
 {
@@ -30,6 +33,7 @@ Response:
 
 ### Login:
 
+End Point: http://app.domain.com/api/login
 
 Request: 
 {email
@@ -49,6 +53,9 @@ Response:{
 
 ### Edit Profile Handler
 
+Endpoint
+
+POST http://app.domain.com/api/editProfile
 
 
 Request:
@@ -102,7 +109,11 @@ Response:
 "message":"Profile Updated" 
 }
 
+Endpoint
 
+POST http://app.domain.com/api/updateProfile
+
+******************************************************************
 ### Request For Blood
 
 
@@ -128,6 +139,12 @@ Response:
             "message":"New Recipient Added, waiting for Admin approval."
 
 }
+
+
+Endpoint
+
+POST http://app.domain.com/api/requestForBlood
+
 ******************************************************************************
 
 
@@ -135,7 +152,12 @@ Response:
 
 This method is for the notification of Admins approval, if admin approves the request a new table in the database will be generated,
 named as username_Recipient, having the list of all the donors with same bloodgroup sorted by distance.
+  
 
+Endpoint
+
+POST http://app.domain.com/api/adminApproval
+  
 
 Request:
 {
@@ -159,6 +181,14 @@ Response:
 
 This method is for donor side notification, when called with a recipient username this will return the details of the recipient that to be served to the donor screen when he looks for recipients.
 
+  
+
+Endpoint
+
+POST http://app.domain.com/api/donorNotification
+  
+
+
 
 Request:
 {
@@ -177,11 +207,20 @@ Response:
             "message":"Blood Required for this patient"
 
 }
+
+
 ********************************************************************************
 
 ### ProcessCompletion
 
 This method is called when the recipient clicks the process completion option, giving the Donor_username, no of units, date. this will drop the username_Recipient table that was generated earlier. and save the data in a process_complete table.
+  
+Endpoint
+
+POST http://app.domain.com/api/processComplete
+  
+
+
 
 Request:
 {
@@ -201,10 +240,15 @@ Request:
 }
 
 
+
 ************************************************
 
 
 ### Logout
+  
+End Point: http://app.domain.com/api/logout
+  
+
 
 
 Request:{
@@ -235,6 +279,5 @@ Response:
 "message" :"This array contains the list of donor username sorted with distance to the recipient",
 "array" -> JsArray(z)
 }
-
 
 
